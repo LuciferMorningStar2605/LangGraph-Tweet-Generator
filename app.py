@@ -1,5 +1,4 @@
 import streamlit as st
-import streamlit.components.v1 as components
 import os
 import time
 import json
@@ -1043,7 +1042,7 @@ st.markdown(
 col_diagram, col_desc = st.columns([1, 1])
 
 with col_diagram:
-    components.html("""
+    st.html("""
     <div style="display:flex;flex-direction:column;align-items:center;padding:1rem 0;gap:0;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;">
 
         <div style="background:#161b22;border:1px solid #484f58;border-radius:10px;padding:1rem 2rem;text-align:center;width:260px;">
@@ -1108,7 +1107,7 @@ with col_diagram:
         </div>
 
     </div>
-    """, height=580)
+    """)
 
 with col_desc:
     st.markdown("""
@@ -1142,7 +1141,7 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-components.html("""
+st.html("""
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.8rem;margin:1rem 0;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;">
     <div style="background:#161b22;border:1px solid #30363d;border-radius:10px;padding:1.3rem 1.5rem;">
         <div style="font-size:0.88rem;font-weight:600;color:#f0f6fc;margin-bottom:0.35rem;">Multi-Agent Collaboration</div>
@@ -1169,7 +1168,7 @@ components.html("""
         <div style="font-size:0.8rem;color:#8b949e;line-height:1.55;">Groq-hosted LLaMA 3.3 70B provides fast response times for a responsive agentic workflow.</div>
     </div>
 </div>
-""", height=240)
+""")
 
 st.markdown('<div class="thin-divider"></div>', unsafe_allow_html=True)
 
@@ -1178,7 +1177,7 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-components.html("""
+st.html("""
 <style>
     .tt { width:100%; border-collapse:collapse; font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif; }
     .tt th { text-align:left; font-size:0.65rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#8b949e; padding:0.7rem 1rem; border-bottom:1px solid #30363d; }
@@ -1197,7 +1196,7 @@ components.html("""
         <tr><td>Python 3.12+</td><td>Runtime environment</td></tr>
     </tbody>
 </table>
-""", height=310)
+""")
 
 
 # ═══════════════════════════════════════════════════════════════════════
