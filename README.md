@@ -1,5 +1,7 @@
 # LangGraph Tweet Generator
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://langgraph-tweet-generator.streamlit.app)
+
 A multi-agent system built on LangGraph that automates the generation of high-quality, engaging tweets through a structured pipeline of specialized AI agents.
 
 Rather than relying on a single LLM call, this project implements a **Filter → Writer → Reviewer** workflow with an iterative feedback loop, producing polished, publish-ready tweets from any given topic.
